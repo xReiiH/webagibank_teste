@@ -1,0 +1,47 @@
+# Projeto: agi_teste
+
+ 
+Projeto de automação de testes para validar funcionalidades WEB utilizando Java, Maven, Selenium e JUnit.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+# Objetivo
+
+Projeto de automação de testes para validar testes de interação de campo input e retorno de busca na lupa.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+# Tecnologias utilizadas
+
+- Java 25
+- Maven 3
+- JUnit 
+- Selenium WebDriver
+- IntelliJ IDEA
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+# Pré-requisitos
+
+Antes de começar, é necessário ter instalado na máquina:
+
+- [Java JDK 25](https://www.oracle.com/java/technologies/downloads/)
+- [Apache Maven](https://maven.apache.org/download.cgi)
+- [IntelliJ IDEA](https://www.jetbrains.com/idea/download/)
+- Navegador Google Chrome
+- ChromeDriver compatível com a versão do navegador
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+# Clonando o projeto
+
+bash
+git clone https://github.com/seu-usuario/seu-repositorio.git
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
